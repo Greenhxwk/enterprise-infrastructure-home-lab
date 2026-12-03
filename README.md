@@ -203,3 +203,26 @@ Future improvements may include infrastructure automation, additional network se
 This is an educational virtual lab. Domain names, network addressing, hostnames, and other environment details shown in public documentation should be treated as sanitized examples.
 
 No passwords, private keys, recovery credentials, personal information, or production configuration data should be published in this repository.
+
+
+## Technical Documentation
+
+Explore the technical documentation and implementation evidence:
+
+- [Infrastructure Architecture](documentation/architecture/architecture-overview.md)
+- [Configuration Documentation & Screenshot Gallery](documentation/README.md)
+
+### Areas Covered
+
+- Active Directory and Group Policy
+- DNS and DHCP
+- Windows file services and access control
+- Ubuntu Linux administration
+- OPNsense firewall and network security
+- Backup and recovery
+
+## Project Status
+
+<badge>Completed</badge>
+
+The seven-phase infrastructure lab is complete. This repository is being maintained as a technical portfolio documenting the architecture, configuration, troubleshooting, and administration experience gained throughout the project.
